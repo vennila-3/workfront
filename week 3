@@ -252,10 +252,62 @@ If Publish as a Help Request Queue is not enabled:
 
 
 
+                                               Routing rules
+Routing rules send issues to specific users or job roles best equipped to resolve the submitted issue or request.
+Routing rule = the instruction that sends a new request to the right person, role, team or project
 
-What is a Request Queue?
-A Request Queue is a place in Workfront where users submit requests to a particular team or department.
+Routing rules are usually associated with queue topics, which are used to control which routing rule will be applied to the issue or request.
+Once created, you cannot move routing rules from one project to another.
+
+What can it send a request to?
+Default Assignee	     One active user or job role
+Default Team	         One active team
+Route to Project	     The project where the issue is added
+
+Why do we need them?
+Without routing rules, someone has to read each request and hand it to the right person. With them, the request goes to the right place automatically.
+
+NOTE :
+*If a user, job role, or team are deactivated after they are associated with a routing rule, the requests continue to be routed to them. 
+You must periodically take an inventory of all routing rules and replace deactivated assignments with active ones
 
 
+                                             Topic Groups
+A topic group is a category in a request queue that holds related topics
+Topic group = a folder that organizes the queue topics.
+
+Why do we need it?
+A queue can get many kinds of requests. Groups let the requester narrow down what they’re asking, one drop-down at a time, instead of facing one long list.
+a group called “Mother’s Day Campaign” with nested groups “Digital Media” and “Print Media” inside it.
+
+You can create up to 10 tiers of Topic Groups within a Request Queue.
+There is no limit to the number of Queue Topics that can be associated with a topic group.
+Topic groups are a reportable object.
+You cannot move topic groups from one project to another.
+
+                                                   Queue topic
+
+A queue topic is one specific type of request that someone can pick when they submit a request.
+Queue topic = the exact kind of request being made.
+                                           
+
+Level                  	What it is
+Request queue	         The project that collects requests
+Topic group	           A folder that organizes related topics (optional)
+Queue topic	           The specific kind of request, chosen last
+
+Example :An IT help desk queue
+
+Topic group     	Queue topics inside it
+Hardware	        Laptop repair, New monitor
+Software	        Install software, Reset password
+
+
+Queue	                              A project that collects requests (Publish as Help Request Queue, status Current)
+Request types	Categories:           Bug Report, Change Order, Issue, Request. At least one.
+Topic group	                        Folder organizing topics, up to 10 tiers
+Queue topic	                        The specific request type, carrying route, form, approval, duration, request types
+Routing rule	                      Sets default assignee, default team and route to project. Link it under Default Route.
+Permissions	                         Who can submit, and the access they get (default Contribute)
 
 
