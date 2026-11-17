@@ -1,0 +1,125 @@
+Week 6: Customization
+ Custom forms, custom fields, form designer ★★★
+ Custom form field types: dropdown, typeahead, multi-select, rich text, sections ★★★
+ How custom forms are inherited in templates ★★★
+ Calculated fields (expressions) ★★★
+ Form logic: conditional fields, show/hide ★★
+ Categories, parameters, and how they differ ★★★
+ Custom statuses, custom menus ★★
+
+
+
+                                 CUSTOM FORMS
+
+A custom form is a set of extra fields you design that users attach to a Workfront object. 
+Custom form = your own extra questions, attached to an object.
+500 fields per form, with slowdown possible above about 100 ✔. Up to 10 forms per object ✔
+
+
+Term	                        What it is
+Custom form                  	The whole set of extra fields
+Custom field	                One field in it, such as “Campaign name”
+Form Designer                 Workfront interface used to create and customize Custom Forms by adding fields and arranging their layout.
+
+  Custom fields: A Custom Field is an individual field added to a Custom Form to collect specific information.
+
+What a form can be attached to
+ projects,
+  tasks, 
+  issues (including request queues), 
+  companies,
+  documents,
+  users,
+  programs,
+  portfolios, 
+  expenses, 
+  groups,
+  job roles,
+  teams, 
+  iterations,
+  billing records, rate cards and assignments
+
+
+                              CUSTOM FORM FIELDS
+Field type	                         Simple meaning
+1. Single Line Text	                 Enter a short text.
+2. Paragraph	                       Enter multiple lines of text.
+3. Rich Text	                       Enter formatted text.
+4. Single-select Dropdown	          Select only one option from a list.
+5. Multi-select Dropdown	          Select multiple options from a list.
+6. Radio Buttons	                  Select one option using radio buttons.
+7. Checkbox Group	                  Select one or multiple options using checkboxes.
+8. Date	                           Select a date.
+9. Calculated	                     Automatically calculate a value using an expression.Value generated from other data
+10. External Lookup	               Retrieve options from an external API. Options come from an external API.External lookup fields are not available in lists when the field has a dependency on another field.
+11. Internal Lookup	             allows users to type the name of an object that exists in Workfront. if i select job roles i could see all job roles in drop down .once done we cant edit
+12. Native Field                   Reference	Display information from an existing Workfront field.
+13. Planning Field                 Connection	Connect to a field in Workfront Planning.
+14. Descriptive Text	            Display instructions or information on the form.
+15. Section Break	                Divide the form into sections.
+16. Adobe XD	                    Add an Adobe XD widget.
+17. Image	                        Display an image.
+18. PDF                           Display a PDF.
+19. Video	                        Display a video.
+
+
+Type 	              What it does
+Display logic	      Shows a field only when a chosen value is selected in a multiple choice field
+Skip logic	        Jumps past fields when a value is chosen, hiding the fields in between
+
+
+                                   How Custom Forms are inherited in Templates
+When a Custom Form is attached to a project template, it can automatically be carried over to a new project created from that template.
+
+
+                                  Calculated Fields (Expressions)
+A Calculated Field automatically generates a value based on an expression or formula.
+
+Why do we use it?
+- To avoid manual calculations.
+- To derive information from existing fields.
+- To display automatically calculated results.
+- To reduce manual errors
+
+Workfront expression functions
+
+## **1. Text Functions**
+
+`ARRAY()`, `ARRAYCONTAINS()`, `ARRAYLENGTH()`, `ARRAYELEMENT()`, `CASE()`, `CONCAT()`, `CONTAINS()`, `ENCODEURL()`, `FORMAT()`, `IF()`, `IFIN()`, `IN()`, 
+`ISBLANK()`, `LEFT()`, `LEN()`, `LOWER()`, `PASCAL()`, `REMOVEACCENTS()`, `REPLACE()`, `REPLACEPATTERN()`, `RIGHT()`, `SEARCH()`, `SORTASCARRAY()`, 
+`SORTDESCARRAY()`, `STRING()`, `SORTASCSTRING()`, `SORTDESCSTRING()`, `SUBSTR()`, `SWITCH()`, `TRIM()`, `UPPER()`
+
+2. Mathematical Functions**
+
+ABS(), AVERAGE(),CEIL(), DIV(),FLOOR(), LN(),LOG(), MAX(),MIN(),NUMBER(), `POWER()`, `PROD()`, `ROUND()`, `SORTASCNUM()`, `SORTDESCNUM()`, `SQRT()`, `SUB()`, `SUM()`
+
+## **3. Date and Time Functions**
+
+`ADDDAYS()`, `ADDWEEKDAYS()`, `ADDMONTHS()`, `ADDYEARS()`, `ADDHOURS()`, `CLEARTIME()`, `DATE()`, `DATEDIFF()`, `DAYOFMONTH()`, `DAYOFWEEK()`, `DAYSINMONTH()`,
+DAYSINSPLITWEEK()`, `DAYSINYEAR()`, `DMAX()`, `DMIN()`, `HOUR()`, `MINUTE()`, `MONTH()`, `SECOND()`, `WEEKDAYDIFF()`, `WORKMINUTESDIFF()`, YEAR()
+
+                                      
+
+                                          Logic (Conditional Fields and Show/Hide).
+
+Form Logic allows administrators to control how fields behave in a Custom Form based on conditions or user selections.
+
+Logic type	                Purpose
+Display Logic	              Shows a field when a condition is met.
+Skip Logic	                Skips fields based on a selection.
+
+                               Display Logic
+Display Logic controls whether a field or section is visible based on a condition.
+
+Important points:
+- It can depend on a previous field's selection.
+- It supports conditions using AND and OR rules.
+- Hidden fields retain their existing values.
+
+                              Skip Logic
+Skip Logic allows Workfront to skip certain fields and move the user to another field based on their selection.
+
+Display Logic	                                 Skip Logic
+Controls field visibility.	                   Controls which fields the user skips.
+Applied to the field that should appear.	     Applied to the field that determines where to skip.
+
