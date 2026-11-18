@@ -62,6 +62,7 @@ Field type	                         Simple meaning
 18. PDF                           Display a PDF.
 19. Video	                        Display a video.
 
+External lookup maximum limit option is 2000 (the first 2000 unique options)
 
 Type 	              What it does
 Display logic	      Shows a field only when a chosen value is selected in a multiple choice field
@@ -105,7 +106,7 @@ DAYSINSPLITWEEK()`, `DAYSINYEAR()`, `DMAX()`, `DMIN()`, `HOUR()`, `MINUTE()`, `M
 Form Logic allows administrators to control how fields behave in a Custom Form based on conditions or user selections.
 
 Logic type	                Purpose
-Display Logic	              Shows a field when a condition is met.
+Display Logic	             Shows a field when a condition is met.
 Skip Logic	                Skips fields based on a selection.
 
                                Display Logic
@@ -123,3 +124,31 @@ Display Logic	                                 Skip Logic
 Controls field visibility.	                   Controls which fields the user skips.
 Applied to the field that should appear.	     Applied to the field that determines where to skip.
 
+
+Category
+A category is a custom form. It is a group of extra fields that you attach to an object like a project, task or issue.
+
+“A category is the API name for a custom form. 
+A parameter is a single custom field inside it.”
+
+
+
+                                                                 Custom status
+
+A custom status is a status you create yourself, in addition to Workfront’s default ones.
+Default statuses (like New, In Progress, Complete) may not match your company’s process. You add your own, for example “Waiting for Client” or “In Review”.
+
+Where	Setup > Project Preferences > Statuses
+Key	Required, unique, and cannot be changed later
+
+Custom menu
+Custom menu means customizing the Main Menu, the navigation list users see. The admin does this with a layout template.
+Different teams need different menus. You hide items they don’t use and reorder the ones they do. That makes Workfront simpler for them.
+
+How it works (verified)
+1	Open a layout template
+2	Click Set Main Menu
+3	Show, hide or reorder items such as Projects, Reports and Requests
+4	Assign the template to users or a group, or they won’t see the change
+The only custom item you can add is Custom Application, which needs Adobe App Builder.
+I could not confirm renaming items or adding any link you like. Don’t claim that.
