@@ -1,0 +1,45 @@
+Week 4: Approvals, documents and notifications
+ Approval processes (project, task, issue, document) ★★★
+ Documents, versions, folders, document approvals ★★
+ Document providers: Box, Google Drive, SharePoint, Adobe Creative Cloud connections ★★
+ Workfront Proof (annotations, proof stages, approvals) ★★
+ Updates, notes, notifications, @mentions ★
+ Notification and email templates ★
+
+
+
+approval process
+
+An approval process is a review step attached to an item. Chosen people must approve before the item can move forward.
+An approval process is a reusable
+The object can be a project, task, issue, or document
+
+Example
+ leave request at work: you apply, your manager reviews it, HR confirms it, and only then is your leave official. Workfront approval processes work the same way.
+
+Three Building Blocks
+
+1)Stage  
+         One step in the checkpoint. A process can have one or many stages.
+         Example: Stage 1 is "Manager review", Stage 2 is "Finance review".
+2)Approvers
+         The people (or teams, or job roles) who decide at that stage. You can choose: Any one of them can approve, or All of them must approve (the "approvals required" setting).
+3) Decision
+         Each approver picks one of these: Approve, Approve with changes, or Reject.
+
+
+How it flows
+            Submit for approval
+                   ↓
+            Stage 1: Manager reviews
+                   ↓ (approved)
+            Stage 2: Finance reviews
+                  ↓ (approved)
+            Work is Approved ✅
+
+
+3 things to remember
+Stages run in order. Stage 2 doesn't start until Stage 1 is approved.
+Rules decide who must agree. One approver is enough, or everyone is required.
+Reject means "go back and fix", not "cancel". The item can be resubmitted.
+
