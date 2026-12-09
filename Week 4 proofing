@@ -11,7 +11,7 @@ Week 4: Approvals, documents and notifications
 approval process
 
 An approval process is a review step attached to an item. Chosen people must approve before the item can move forward.
-An approval process is a reusable
+An approval process is a reusable. but we could create one approval process for one object. One object = one approval process. Many steps = many stages.
 The object can be a project, task, issue, or document
 
 Example
@@ -42,4 +42,23 @@ How it flows
 Stages run in order. Stage 2 doesn't start until Stage 1 is approved.
 Rules decide who must agree. One approver is enough, or everyone is required.
 Reject means "go back and fix", not "cancel". The item can be resubmitted.
+
+
+                                             The two types of Approvals
+1. Existing approval (reusable)
+An approval process that was built once and saved so many items can use it.
+
+Example: "Standard Banner Approval" (Brand Manager, then Legal) is saved once. Every banner project picks it from the list.
+Same stages and approvers every time
+Edit it in one place and it updates for future use
+Best for repeating, standard work
+
+2. Single use (one-time)
+An approval process built just for this one item. It is not saved for others to reuse.
+
+Example: A one-off project needs sign-off from a special client rep who won't be needed again.
+You create the stages and approvers on the spot
+Only affects this item
+Best for one-off or unusual work
+
 
