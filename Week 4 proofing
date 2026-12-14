@@ -8,7 +8,7 @@ Week 4: Approvals, documents and notifications
 
 
 
-approval process
+                                                      Approval process
 
 An approval process is a review step attached to an item. Chosen people must approve before the item can move forward.
 An approval process is a reusable. but we could create one approval process for one object. One object = one approval process. Many steps = many stages.
@@ -61,4 +61,30 @@ You create the stages and approvers on the spot
 Only affects this item
 Best for one-off or unusual work
 
+
+                                               Documents, versions, folders, document approvals ★★
+A document in Workfront is a file attached to a piece of work (a project, task, issue, etc.), so everyone works from one place instead of emailing files around.
+
+Version
+Each time you upload a changed file to the same document, it becomes a new version (v1, v2, v3).
+The latest version is the current version.
+Older versions are kept, so you can look back or go back to one.
+This is better than uploading "Banner_final_v2_REAL_final.psd" as separate files.
+
+Folder
+A way to organize documents inside a project, like folders on your computer. You can nest folders (subfolders) and set who can see each one.
+Example: folders named "Drafts", "Client Approved", "Contracts".
+
+
+Document approval
+Sending a document (a specific version) to people for a decision: Approve, Approve with changes, or Reject. 
+It works like the project approvals we just practiced, with stages and approvers.
+
+Project approval	                                         Document approval
+Starts when	Status changes to the trigger status	        You send the document for approval
+What is approved	The project                             A specific version of the file
+After rejection	Change status again	                     Upload a new version and resubmit
+
+Why use versions instead of uploading a new document?"
+Versions keep the full history of one file in a single place. Reviewers can compare the rejected version with the corrected one, and the feedback stays traceable. The approval applies to a specific version, so a changed file needs its own approval
 
