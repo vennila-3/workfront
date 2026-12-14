@@ -71,14 +71,33 @@ The latest version is the current version.
 Older versions are kept, so you can look back or go back to one.
 This is better than uploading "Banner_final_v2_REAL_final.psd" as separate files.
 
-Folder
+                             Folder
 A way to organize documents inside a project, like folders on your computer. You can nest folders (subfolders) and set who can see each one.
 Example: folders named "Drafts", "Client Approved", "Contracts".
 
 
-Document approval
+                            Document approval
 Sending a document (a specific version) to people for a decision: Approve, Approve with changes, or Reject. 
 It works like the project approvals we just practiced, with stages and approvers.
+
+In document approval we have 2 types of approvals :Simple, advance proof 
+
+Simple proof
+        Creates the proof right away, with default settings.
+        No setup screen. You pick the reviewers and it's sent.
+        Workfront builds a basic one-stage workflow in the background.
+        Use it for quick checks.
+
+Advanced proof
+          Opens the New proof screen you saw (Files, Workflow, Stages, Recipients).
+          You control the setup before sending:
+               Workflow type: Basic or Automated
+               Workflow template: a saved, reusable workflow (optional)
+               Stages: one or many, each with its own name
+               Recipients and proof role: Reviewer, or Reviewer & approver
+               Email alerts: for example Daily summary
+          Use it for multi-step reviews, such as Brand and then Legal.
+
 
 Project approval	                                         Document approval
 Starts when	Status changes to the trigger status	        You send the document for approval
@@ -87,4 +106,15 @@ After rejection	Change status again	                     Upload a new version an
 
 Why use versions instead of uploading a new document?"
 Versions keep the full history of one file in a single place. Reviewers can compare the rejected version with the corrected one, and the feedback stays traceable. The approval applies to a specific version, so a changed file needs its own approval
+
+
+
+
+                      Document providers: Box, Google Drive, SharePoint, Adobe Creative Cloud 
+
+When you add a file to a Workfront project, there are two places that file can live:
+     Inside Workfront (you upload it from your computer), or
+     In another storage system your company already uses
+A document provider is that other storage system, connected to Workfront. The four you need to know are Box, Google Drive, SharePoint, and Adobe Creative Cloud.
+
 
