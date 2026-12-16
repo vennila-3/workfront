@@ -118,3 +118,37 @@ When you add a file to a Workfront project, there are two places that file can l
 A document provider is that other storage system, connected to Workfront. The four you need to know are Box, Google Drive, SharePoint, and Adobe Creative Cloud.
 
 
+Why do we need it? :Imagine a company where everyone already keeps files in Google Drive.
+Without a provider:
+You download the file from Drive, then upload it to Workfront.
+Now there are two copies.
+Someone edits the Drive copy. The Workfront copy is old. People ask, "which one is the latest?"
+
+
+
+                                       Workfront Proof (annotations, proof stages, approvals) ★★
+
+A proof is an online review of a file. You put a file (a design, PDF, image, video, or web page) into Workfront. 
+The reviewers open it in their browser, write comments on it, and give a decision such as approve or reject.
+                      Approvals vs proof
+Approval = "Do you say yes or no to this?" It's a decision.
+Proof = "Please look at this file, mark it up, and then say yes or no." It's a review of a file.
+
+                          Annotations
+Annotation = a comment placed directly on the file, on the exact spot.
+Types: pin (point comment), draw (shapes, arrows, freehand), highlight (text markup), reply.
+Why: the designer sees where and what to change, and all comments stay in one place.
+Reply = answers another comment, so the discussion stays tied to that spot.
+Old comments stay on the old version, so you can check they were fixed in the new one
+
+
+                 Decision
+After a reviewer has looked at the file and added comments, the approver gives a final answer on the proof. That answer is the decision.
+
+Decision	                       Plain meaning                                 	What happens next
+Approved	                       "All good."          	                      The proof moves to the next stage, or is finished if it was the last stage
+Approved with changes          	"Fine, but fix these small things."        	The proof usually moves on, and the designer makes the listed fixes
+Changes required	               "Not acceptable yet."                      	The designer fixes the file, uploads a new version, and the review starts again
+
+
+
