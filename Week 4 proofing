@@ -152,3 +152,38 @@ Changes required	               "Not acceptable yet."                      	The 
 
 
 
+
+                                      Updates, notes, notifications and @mentions
+
+
+Workfront has built-in ways for the team to talk about the work, right where the work is, instead of using separate emails or chats.
+A notice board attached to every project, task and issue. Anyone with access can post on it, and the board stays with the work.
+
+  
+Tool	          What it is	                                                                                                                                      Example
+Update	       A message posted on a project, task or issue. It shows in the Updates tab as a conversation, and people can reply.                              	"Banner draft is ready for review."
+Note         	A comment on a specific object, shown in its Updates area. Notes are usually about that item (and on tasks can be posted to the project too).   	"Client asked to move the deadline."
+@mention      Typing @ followed by a person's name inside an update, which notifies that person directly.                                                      "@Vennila please check the Legal comments."
+
+Why we need them?
+One place for discussion, tied to the work.
+History stays with the project, so a new team member can read what happened.
+@mention makes sure the right person actually sees it, instead of hoping they read the whole thread.
+
+                                       Notifications
+A notification is an alert Workfront sends you when something happens that matters to you.
+your phone buzzing when someone replies to your message. You don't have to keep checking, the system tells you.
+
+
+
+                                        Email Template
+An email template is the pre-written layout of an email that Workfront sends automatically. 
+It has a subject, a body, and placeholders that fill in the real details each time.
+
+What an email template contains
+
+Part               	Meaning	Example
+Subject	The email's title line	"Action needed: approve {project name}"
+Body	The message text, with formatting and links	"Hi {user name}, please review..."
+Placeholders	Details replaced automatically	{user name}, {task name}, {due date}
+Link	Takes the person straight to the item	"Open the task"
